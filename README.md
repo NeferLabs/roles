@@ -57,7 +57,6 @@ Prospective candidates should be able to demonstrate the skills, experience, and
 
 ## Department of Engineering
 
-- [Director of Engineering](/roles/departments/de/DIRECTOR_OF_ENGINEERING.md)
 - [Project Lead (Project Owner)](/roles/departments/de/PROJECT_LEAD.md)
 - [Staff Software Engineer (Code Owner)](/roles/departments/de/STAFF_SOFTWARE_ENGINEER.md)
 - [Senior Software Engineer](/roles/departments/de/SENIOR_SOFTWARE_ENGINEER.md)
