@@ -61,6 +61,7 @@ Prospective candidates should be able to demonstrate the skills, experience, and
 - [Staff Software Engineer (Code Owner)](/roles/departments/de/STAFF_SOFTWARE_ENGINEER.md)
 - [Senior Software Engineer](/roles/departments/de/SENIOR_SOFTWARE_ENGINEER.md)
 - [Software Engineer](/roles/departments/de/SOFTWARE_ENGINEER.md)
+- [Defense Technology Engineer](/roles/departments/de/DEFENSE_TECHNOLOGY_ENGINEER.md)
 
 [All positions (including closed)](/roles/departments/de/)
 
